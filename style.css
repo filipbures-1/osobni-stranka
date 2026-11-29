@@ -92,6 +92,9 @@ footer{
   width: 100%;
   max-width: 100%;
 }
+a{
+  color: var(--link-color);
+}
 @media (min-width: 40em) {
   #projekty{
     grid-template-columns: repeat(2, 1fr);
@@ -144,7 +147,29 @@ footer{
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root{
+    --background-color: #ffffff;
+    --text-color: #000000;
+    --figcaption-color: #000000;
+    --h-color: #000000;
+    --link-color: #0000aa;
+    --border-color: #000000;
+    --box-shadow-color: transparent;
+    --nav-a-color: #000000;
+    --nav-a-hover-background-color: #000000;
+    --nav-a-hover-color: #ffffff;
+  }
+  body, header, main, section, article, footer, .card {
+    background-image: none;
+  }
+  .card{
+    border-width: 0.25rem;
+    border-color: var(--border-color);
+    box-shadow: none;
+  }
+  .site-header nav a, a{
+    text-decoration: underline;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
