@@ -173,7 +173,12 @@ a{
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  nav a:hover, nav a:focus{
+    transition: none;
+  }
+  html{
+    scroll-behavior: auto;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
