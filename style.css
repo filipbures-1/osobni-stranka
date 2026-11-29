@@ -9,6 +9,7 @@
   --nav-a-color: #5a3221;
   --nav-a-hover-background-color: #5a3221;
   --nav-a-hover-color: #fff;
+  --card-background-color: rgba(255, 255, 255, 0.25);
 }
 *{
   box-sizing: border-box;
@@ -86,6 +87,8 @@ img{
   border: 0.25rem solid var(--border-color);
   border-radius: 0.25rem;
   box-shadow: 0.1rem 0.1rem 0.1rem var(--box-shadow-color);
+  background-color: var(--card-background-color);
+  backdrop-filter: blur(0.5rem);
 }
 footer{
   text-align: center;
@@ -182,7 +185,12 @@ a{
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root{
+    --card-background-color: rgba(255, 255, 255);
+  }
+  .card{
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
