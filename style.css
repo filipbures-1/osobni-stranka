@@ -4,6 +4,11 @@
   --figcaption-color: rgb(81, 80, 80);
   --h-color: #664930;
   --link-color: #0000EE;
+  --border-color: #997E67;
+  --box-shadow-color: #856d58;
+  --nav-a-color: #5a3221;
+  --nav-a-hover-background-color: #5a3221;
+  --nav-a-hover-color: #fff;
 }
 *{
   box-sizing: border-box;
@@ -19,10 +24,68 @@ body {
   color: var(--text-color);
 }
 h1, h2, h3, h4, h5, h6{
-    color: var(--h-color);
+  color: var(--h-color);
+}
+.site-header{
+  text-align: center;
+  padding-inline: 1rem;
+  padding-block: 1rem;
+}
+.site-header nav ul{
+  justify-content: center;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+}
+.site-header nav a{
+  display: block;
+  padding: 2rem;
+  color: var(--nav-a-color);
+  text-decoration: none;
+  padding-block: 1rem;
+  padding-inline: 2rem;
+}
+nav a:hover, nav a:focus{
+  background-color: var(--nav-a-hover-background-color);
+  color: var(--nav-a-hover-color);
+  transition: color 0.3s ease, background-color 0.3s ease;
+
 }
 figcaption{
   color: var(--figcaption-color);
+}
+main {
+  width: 100%;
+  max-width: 75rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+img{
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+#o-mne {
+  max-width: 45rem;
+  margin-inline: auto;
+  margin-block: 2rem;
+
+}
+#projekty{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-block: 2rem;
+}
+#projekty-nadpis{
+  grid-column: 1/-1;
+
+}
+.card{
+  padding: 1rem;
+  border: 0.25rem solid var(--border-color);
+  border-radius: 0.25rem;
+  box-shadow: 0.1rem 0.1rem 0.1rem var(--box-shadow-color);
 }
 footer{
   text-align: center;
@@ -30,15 +93,39 @@ footer{
   max-width: 100%;
 }
 @media (min-width: 40em) {
-  /* TODO */
+  #projekty{
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .site-header nav{
+    width: 100%;
+  }
+  .site-header nav ul{
+    max-width: 100%;
+    width: 100%;
+    flex-direction: row;
+  }
+  .site-header nav li{
+    flex: 1;
+  }
+  .site-header nav a{
+    display: block;
+    width: 100%;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  #projekty{
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .site-header nav li{
+    flex: 0 1 auto;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  #projekty{
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -47,7 +134,12 @@ footer{
   --text-color: #CFCFCF;
   --figcaption-color: rgb(165, 165, 165);
   --h-color: #e6e6e6;
-  --link-color: #0000EE;
+  --link-color: #81a4d5;
+  --border-color: #696868;
+  --box-shadow-color:#545454;
+  --nav-a-color: #9e9d9d;
+  --nav-a-hover-background-color: #9e9d9d;
+  --nav-a-hover-color: #252525;
   }
 }
 
