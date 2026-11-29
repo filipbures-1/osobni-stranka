@@ -37,6 +37,7 @@ h1, h2, h3, h4, h5, h6{
   list-style-type: none;
   display: flex;
   flex-direction: column;
+  gap: 0.75rem;
 }
 .site-header nav a{
   display: block;
@@ -192,7 +193,26 @@ a{
     backdrop-filter: none;
   }
 }
+/*S pomocí Google Gemini*/
+@media (forced-colors: active) { 
+  :root {
+    --background-color: Canvas;
+    --text-color: CanvasText;
+    --figcaption-color: CanvasText;
+    --h-color: CanvasText;
+    --link-color: LinkText;
+    --border-color: ButtonText;
+    --box-shadow-color: transparent;
+    --nav-a-color: ButtonText;
+    --nav-a-hover-background-color: Highlight;
+    --nav-a-hover-color: HighlightText;
+    --card-background-color: Canvas;
+  }
 
-@media (forced-colors: active) {
-  /* TODO */
+  .site-header nav a{
+    border: 0.15rem solid ButtonText;
+  }
+  a:focus-visible, .site-header nav a:focus-visible, .skip-link:focus-visible {
+    outline: 0.2rem solid Highlight;
+  }
 }
