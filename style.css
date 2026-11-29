@@ -1,7 +1,13 @@
 :root{
-
+  --background-color: #FFDBBB;
+  --text-color: black;
+  --figcaption-color: rgb(81, 80, 80);
+  --h-color: #664930;
+  --link-color: #0000EE;
 }
-
+*{
+  box-sizing: border-box;
+}
 html {
   scroll-behavior: smooth;
 }
@@ -9,6 +15,14 @@ body {
   line-height: 1.6rem;
   font-size: 1rem;
   margin: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+h1, h2, h3, h4, h5, h6{
+    color: var(--h-color);
+}
+figcaption{
+  color: var(--figcaption-color);
 }
 footer{
   text-align: center;
@@ -29,7 +43,11 @@ footer{
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+  --background-color: #252525;
+  --text-color: #CFCFCF;
+  --figcaption-color: rgb(165, 165, 165);
+  --h-color: #e6e6e6;
+  --link-color: #0000EE;
   }
 }
 
