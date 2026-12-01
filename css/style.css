@@ -116,6 +116,9 @@ a{
 .skip-link:focus-visible {
   left: 1rem;
 }
+a:focus-visible, .site-header nav a:focus-visible, .skip-link:focus-visible {
+  outline: 0.2rem solid var(--nav-a-hover-background-color);
+}
 @media (min-width: 40em) {
   #projekty{
     grid-template-columns: repeat(2, 1fr);
