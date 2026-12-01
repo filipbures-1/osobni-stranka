@@ -1,8 +1,5 @@
 # Zpráva o přístupnosti
 
-Příklady řádků nahraďte vlastními výsledky. Zapište alespoň tři skutečné nálezy
-a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`).
-
 ## Výsledky nástrojů
 
 | Nástroj | Před opravami | Po opravách |
