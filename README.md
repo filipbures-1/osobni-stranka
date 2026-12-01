@@ -1,3 +1,19 @@
+# Filip Bureš – osobní stránka
+
+Jednostránková osobní vizitka studenta IT na SPŠE Ječná vytvořená s důrazem na sémantické HTML5, responzivní rozvržení a přístupnost podle standardu WCAG 2.2 (úroveň AA).
+
+## Živá verze webu
+
+Stránka je automaticky nasazena přes GitHub Actions na adrese:  
+[https://filipbures-1.github.io/osobni-stranka/](https://filipbures-1.github.io/osobni-stranka/)
+
+## Struktura a funkce
+
+- **O mně** – stručné představení.
+- **Projekty** – přehled školních a vlastních projektů (např. *FinanceManager*, hry v Unity).
+- **Dovednosti** – přehledná tabulka dovedností.
+- **Kontakt** – přímý e-mailový kontakt.
+
 ## Media rules
 
 | Media rule | Co se mění a proč |
