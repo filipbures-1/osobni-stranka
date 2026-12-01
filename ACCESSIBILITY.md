@@ -6,6 +6,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 ## Výsledky nástrojů
 
 | Nástroj | Před opravami | Po opravách |
+| --- | --- | --- |
 | Lighthouse (Accessibility) | 100 | 100 |
 | WAVE (Errors a Contrast Errors) | 0 Errors, 0 Contrast Errors | 0 Errors, 0 Contrast Errors |
 | Test klávesnicí | Všechny interaktivní prvky jsou dostupné a fokus je viditelný | Všechny interaktivní prvky jsou dostupné a fokus je viditelný |
@@ -13,6 +14,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
+| --- | --- | --- | --- |
 | Chybějící CSS styly pro `.skip-link` (odkaz je trvale viditelný bez zvýraznění při fokusu) | Testování klávesnicí a kontrola CSS | ccbbdd8 | 2.4.1 |
 | Chybějící pravidlo `:focus-visible` v základním režimu (definováno pouze ve `forced-colors`) | Testování klávesnicí a kontrola CSS | 218804f | 2.4.7 |
 | Chybějící odsazení (`padding`) a ohraničení buněk v tabulce dovedností | Vizuální kontrola při procházení stránky a kontrola CSS | 3aab88e | 1.3.1, 1.4.12 |
@@ -20,6 +22,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 ## Test media rules
 
 | Nastavení | Co jsem při emulaci viděl | V pořádku |
+| --- | --- | --- |
 | prefers-color-scheme: dark | Pozadí se přepnulo na tmavě šedé (`#252525`), text na světlý (`#F0F0F0`) a odkazy na světle modrou se zachováním dostatečného kontrastu | Ano |
 | prefers-contrast: more | Pozadí se změnilo na čistě bílé (`#FFFFFF`), text na černý (`#000000`), zmizely stíny a všechny odkazy se podtrhly  | Ano |
 | prefers-reduced-motion: reduce | Vypnulo se plynulé posouvání stránky (`scroll-behavior: auto`) i barevné přechody (`transition: none`) při najetí na odkazy | Ano |
